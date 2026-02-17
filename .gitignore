@@ -1,0 +1,25 @@
+# Large files
+*.bam
+*.bai
+*.bigWig
+*.bw
+*.narrowPeak
+*.bed
+*.gz
+*.zip
+*.tar
+*.npz
+*.RData
+*.rds
+
+# QC and Output directories with large files
+out_atac_rn7_pe/
+analysis_report_files/
+multiqc_data/
+
+# Logs
+*.log
+*.out
+
+# System files
+.DS_Store
